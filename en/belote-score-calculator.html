@@ -1,0 +1,61 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Belote score calculator, ties included | ENTAME Belote</title>
+<meta name="description" content="Enter the takers’ points, belote or a capot, and get both teams’ scores: contract made, contract failed or a tie.">
+<link rel="canonical" href="https://belote.r3mberlabs.com/en/belote-score-calculator.html">
+<link rel="alternate" hreflang="fr" href="https://belote.r3mberlabs.com/calculateur-score-belote.html"><link rel="alternate" hreflang="en" href="https://belote.r3mberlabs.com/en/belote-score-calculator.html"><link rel="alternate" hreflang="x-default" href="https://belote.r3mberlabs.com/calculateur-score-belote.html">
+<meta name="theme-color" content="#100e10" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#fff4e2" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="ENTAME Belote">
+<meta property="og:title" content="Belote score calculator, ties included | ENTAME Belote">
+<meta property="og:description" content="Enter the takers’ points, belote or a capot, and get both teams’ scores: contract made, contract failed or a tie.">
+<meta property="og:url" content="https://belote.r3mberlabs.com/en/belote-score-calculator.html">
+<meta property="og:image" content="https://belote.r3mberlabs.com/assets/img/partage-1200x630.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ENTAME BELOTE in large letters on a table, between four hands, with the jack, king and queen.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="../assets/img/icon-180.png">
+<link rel="preload" href="../jeu/DMSans.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/guides.css">
+<script defer src="../assets/calcul.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Belote score calculator","url":"https://belote.r3mberlabs.com/en/belote-score-calculator.html","inLanguage":"en","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"JavaScript","author":{"@type":"Organization","name":"r3mber","url":"https://r3mberlabs.com/"},"about":{"@type":"Thing","name":"Belote"},"mentions":{"@type":"MobileApplication","@id":"https://belote.r3mberlabs.com/#app","name":"ENTAME Belote"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ENTAME Belote","item":"https://belote.r3mberlabs.com/en/"},{"@type":"ListItem","position":2,"name":"Score calculator","item":"https://belote.r3mberlabs.com/en/belote-score-calculator.html"}]}</script></head>
+<body><header class="site-head"><a class="wm" href="../en/" aria-label="ENTAME Belote, home"><img src="../assets/img/entame-belote.svg" width="1000" height="476" alt=""></a><nav class="site-nav" aria-label="Site"><a href="../en/">The game</a><a href="../en/belote-rules.html" aria-current="true">Rules</a><a href="../en/support.html">Help</a><a class="langue" href="../calculateur-score-belote.html" hreflang="fr" lang="fr" aria-label="Version française">FR</a></nav></header><main class="guide"><nav aria-label="Rules"><a href="../en/belote-rules.html">Belote rules</a><a href="../en/belote-card-values.html">Card values</a><a href="../en/belote-when-to-take.html">Take or pass</a><a href="../en/belote-partner-play.html">Playing with your partner</a><a href="../en/belote-and-rebelote.html">Belote and rebelote</a><a href="../en/belote-scoring.html">Scoring</a><a href="../en/belote-last-trick.html">The last trick</a><a href="../en/belote-capot.html">Capot</a><a href="../en/belote-tie.html">81 to 81</a><a href="../en/belote-score-calculator.html" aria-current="page">Score calculator</a><a href="../en/belote-with-friends.html">With friends</a><a href="../en/belote-vs-coinche.html">Belote or coinche</a></nav><h1>Belote score calculator</h1><p class="maj">One deal of classic belote, scored by the French federation’s rules.</p>
+<form id="calcul" class="calcul" autocomplete="off" novalidate>
+<p class="champ"><label for="points">Takers’ points</label><input id="points" name="points" type="text" inputmode="numeric" value="98" maxlength="3" aria-describedby="aide erreur"></p>
+<p class="aide" id="aide">Their tricks and the ten for the last one, without belote. Counted the defenders instead? Subtract their total from 162.</p>
+<p class="erreur" id="erreur" role="alert"></p>
+<fieldset><legend>Belote and rebelote</legend><div class="opts"><label class="opt"><input type="radio" name="belote" value="" checked><span>Nobody</span></label><label class="opt"><input type="radio" name="belote" value="preneurs"><span>Takers</span></label><label class="opt"><input type="radio" name="belote" value="defense"><span>Defenders</span></label></div></fieldset>
+<fieldset><legend>Capot, all eight tricks</legend><div class="opts"><label class="opt"><input type="radio" name="capot" value="" checked><span>Nobody</span></label><label class="opt"><input type="radio" name="capot" value="preneurs"><span>Takers</span></label><label class="opt"><input type="radio" name="capot" value="defense"><span>Defenders</span></label></div></fieldset>
+<details><summary>Any points held over?</summary><p class="champ"><label for="litige">Held over</label><input id="litige" name="litige" type="text" inputmode="numeric" value="" placeholder="0" maxlength="4"></p></details>
+<div class="resultat" id="resultat"><h2 id="verdict">Contract made</h2><table aria-labelledby="verdict"><tbody><tr><th scope="row">Takers score</th><td class="n" id="preneurs">98</td></tr><tr><th scope="row">Defenders score</th><td class="n" id="defense">64</td></tr></tbody></table><p id="detail"></p></div><p class="sr" id="annonce" aria-live="polite"></p></form>
+<noscript><p>The calculator needs JavaScript. The method below lets you do it all by hand.</p></noscript>
+<figure class="photo"><img src="../jeu/photo-marque-m.webp" srcset="../jeu/photo-marque-m.webp 800w, ../jeu/photo-marque.webp 1664w" sizes="(max-width:42rem) 92vw, 42rem" width="1664" height="936" loading="lazy" alt="The tip of a pencil on the score sheet."></figure>
+<h2 id="method">How the score is worked out</h2>
+<ol>
+<li>A deal is worth 162 points, last trick included. If the takers have 98, the defenders have 64.</li>
+<li>Add 20 to the team that has belote.</li>
+<li>Compare. The takers must be <strong>ahead</strong>. If they are, each team scores its total.</li>
+<li>If they are behind, they score zero, or 20 if they have belote. The defenders score 162, plus their belote.</li>
+<li>On a tie, the defenders score their total and the takers’ total is held over.</li>
+</ol>
+<h2 id="cases">The cases that make people argue</h2>
+<div class="wide"><table>
+<thead><tr><th scope="col">The deal</th><th scope="col" class="n">Takers</th><th scope="col" class="n">Defenders</th></tr></thead>
+<tbody>
+<tr><th scope="row">72 points and belote</th><td class="n">92</td><td class="n">90</td></tr>
+<tr><th scope="row">70 points and belote</th><td class="n">20</td><td class="n">162</td></tr>
+<tr><th scope="row">90 points, defenders have belote</th><td class="n">0</td><td class="n">182</td></tr>
+<tr><th scope="row">81 points, no belote</th><td class="n">0</td><td class="n">81</td></tr>
+<tr><th scope="row">Capot by the takers with belote</th><td class="n">272</td><td class="n">0</td></tr>
+<tr><th scope="row">Capot by the defenders</th><td class="n">0</td><td class="n">252</td></tr>
+</tbody></table></div>
+<p>Don’t have the total yet? <a href="belote-scoring.html#values">See what each card is worth</a>.</p>
+<p class="next">In ENTAME Belote, the game does the counting after every deal.</p>
+<p class="src">Reference, in French: <a href="https://www.ffbelote.org/wp-content/uploads/2016/01/regles-officielles-de-la-Belote-27-01-2016.pdf" hreflang="fr" rel="noopener noreferrer">Fédération française de belote, official rules, January 27, 2016</a>.</p>
+</main><footer class="site-foot"><nav aria-label="Information"><a href="../en/belote-rules.html">Rules</a><a href="../en/support.html">Help</a><a href="../conditions.html" hreflang="fr">Terms (French)</a><a href="../confidentialite.html" hreflang="fr">Privacy (French)</a><a href="../mentions-legales.html" hreflang="fr">Legal notice (French)</a></nav><p>ENTAME Belote, a game by the r3mber studio. Coming soon to the App Store.</p><p>Any questions? <a href="mailto:support@r3mberlabs.com">support@r3mberlabs.com</a></p><p>Campaign images and game artwork © ENTAME. DM Sans typeface, SIL Open Font License 1.1 (<a href="../jeu/dmsans-OFL.txt">licence text</a>).</p></footer></body></html>

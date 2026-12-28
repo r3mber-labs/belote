@@ -1,0 +1,57 @@
+# ENTAME Belote
+
+> ENTAME Belote est un jeu de belote classique pour iPhone, créé par le studio r3mber. On y joue à quatre, deux contre deux, en solo hors connexion, en ligne ou entre amis à une table privée.
+
+- État : pas encore sorti. Bientôt sur l’App Store, en français et en anglais, sans date annoncée.
+- Modes : Solo hors connexion et En ligne (une donne, 501 ou 1000 points), Entre amis (table rejointe avec un code à six chiffres, 501 ou 1000 points).
+- Règles : belote classique de la Fédération française de belote. Une carte retournée, deux tours pour prendre, 162 points par donne. Ni annonces, ni sans-atout, ni tout-atout. La coinche n’est pas dans le jeu.
+- Aucune publicité.
+
+## Réponses courtes
+
+- Combien de points dans une donne de belote ? 162 : 152 points de cartes et dix pour le dernier pli, le dix de der.
+- Combien faut-il de points pour réussir son contrat ? 82, ou 72 dans les plis si les preneurs ont la belote, 92 si la défense l’a.
+- Que vaut la belote et rebelote ? 20 points, pour le roi et la dame d’atout dans la même main. L’équipe les garde même si elle perd la donne. Le règlement accepte les deux ordres.
+- Que vaut un capot ? 252 points, 272 avec la belote.
+- Qui marque à 81 partout ? La défense marque 81. Les 81 points des preneurs vont à l’équipe qui gagne la donne suivante.
+- Fréquences sur 100 000 donnes simulées avec le moteur du jeu : belote présente 28 fois sur cent, capot 5,7 fois sur cent, litige sept fois sur mille, dix de der décisif une fois sur douze.
+
+## Pages
+
+- [Accueil](https://belote.r3mberlabs.com/): présentation du jeu, des trois modes et des cartes.
+- [Aide et contact](https://belote.r3mberlabs.com/support.html): écrire au studio, code d’une table, effacement des données.
+- [Studio r3mber](https://r3mberlabs.com/)
+
+## Guides
+
+- [Les règles de la belote à quatre](https://belote.r3mberlabs.com/regles-de-la-belote.html): Valet, 9, as : l’ordre des cartes, la prise, quand couper, quand monter, la belote et le compte des 162 points. Avec un pli à décider.
+- [Valeur des cartes à la belote](https://belote.r3mberlabs.com/valeur-des-cartes-belote.html): Valet 20, 9 à 14, as 11, 10 à 10, roi 4, dame 3 à l’atout. Hors atout, le valet tombe à 2 et le 9 à zéro. L’ordre, le tableau et trois plis à compter.
+- [Quand prendre à la belote ? Trois mains à juger](https://belote.r3mberlabs.com/quand-prendre-a-la-belote.html): Quatre atouts sans valet ni 9, une belote toute seule, un valet et un 9 au deuxième tour. Décide, puis compare avec 4000 donnes rejouées.
+- [Jouer avec son partenaire à la belote](https://belote.r3mberlabs.com/jouer-avec-son-partenaire.html): Quelle carte donner quand ton partenaire tient le pli, comment demander une couleur en se défaussant, quand rejouer atout.
+- [Belote et rebelote : quand le dire, combien ça vaut](https://belote.r3mberlabs.com/belote-et-rebelote.html): Le roi et la dame d’atout dans la même main valent 20 points. Laquelle jouer d’abord, quand annoncer, et ce qu’il en reste si tu perds la donne.
+- [Compter les points à la belote](https://belote.r3mberlabs.com/points-belote.html): Valeur des cartes, dix de der, belote et rebelote, capot, litige à 81 partout : qui marque combien, avec un exemple pour chaque cas.
+- [Le dix de der : ce que vaut le dernier pli](https://belote.r3mberlabs.com/dix-de-der.html): Le dernier pli d’une donne de belote rapporte dix points de plus. Qui les marque, quand ils décident du contrat, et comment garder la bonne carte.
+- [Le capot : huit plis, 252 points](https://belote.r3mberlabs.com/capot-belote.html): Gagner les huit plis à la belote rapporte 252 points, 272 avec la belote. Comment on le compte, à quelle fréquence il tombe, et comment le tenter.
+- [81 à 81 à la belote : qui marque ?](https://belote.r3mberlabs.com/litige-belote.html): À égalité, la défense marque ses points et ceux des preneurs attendent la donne suivante. Deux exemples chiffrés, et le cas de 91 partout.
+- [Calculateur de score à la belote](https://belote.r3mberlabs.com/calculateur-score-belote.html): Entre les points des preneurs, la belote ou le capot : la page donne la marque des deux équipes, contrat réussi, chuté ou en litige.
+- [Une belote entre amis, sur place ou à distance](https://belote.r3mberlabs.com/belote-entre-amis.html): Ce qu’il faut pour une belote entre amis : 32 cartes, deux équipes, cinq choses à décider avant la première donne, et combien de temps ça dure.
+- [Belote ou coinche : ce qui change](https://belote.r3mberlabs.com/belote-ou-coinche.html): Mêmes cartes, mêmes plis, mais une autre façon de choisir l’atout. Les différences entre la belote classique et la coinche, en un tableau.
+- [Lexique de la belote](https://belote.r3mberlabs.com/lexique-belote.html): Pisser, charger, dedans, dix de der, litige, retourne : 33 mots de la belote, chacun avec sa définition et un exemple de table.
+- [Tous les guides](https://belote.r3mberlabs.com/guides.html)
+
+## English
+
+- [Home](https://belote.r3mberlabs.com/en/)
+- [How to play belote](https://belote.r3mberlabs.com/en/belote-rules.html): Classic French belote for four players: card order, taking the trump suit, when you must ruff, and how 162 points decide each deal.
+- [Belote card values](https://belote.r3mberlabs.com/en/belote-card-values.html): In trumps: jack 20, nine 14, ace 11, ten 10, king 4, queen 3. In other suits the jack drops to 2 and the nine to zero. With three tricks to count.
+- [When should you take in belote? Three hands to judge](https://belote.r3mberlabs.com/en/belote-when-to-take.html): Four trumps without the jack or the 9, a bare belote, a jack and a 9 in the second round. Decide, then compare with 4,000 simulated deals.
+- [Playing with your partner in belote](https://belote.r3mberlabs.com/en/belote-partner-play.html): Which card to give when your partner is winning the trick, how to ask for a suit with a discard, and when to lead trumps back.
+- [Belote and rebelote: when to say it, what it scores](https://belote.r3mberlabs.com/en/belote-and-rebelote.html): The king and queen of trumps in one hand score 20 points. Which one to play first, when to announce, and what is left if you lose the deal.
+- [How belote scoring works](https://belote.r3mberlabs.com/en/belote-scoring.html): What each card is worth, the ten for the last trick, belote and rebelote, capot, and what happens at 81 each. With worked examples.
+- [The last trick in belote is worth ten extra points](https://belote.r3mberlabs.com/en/belote-last-trick.html): The last trick of a belote deal scores ten extra points, the dix de der. Who gets them, when they decide the contract, and how to keep the right card.
+- [Capot: eight tricks, 252 points](https://belote.r3mberlabs.com/en/belote-capot.html): Winning all eight tricks in belote scores 252 points, or 272 with belote. How it is counted, how often it happens, and how to go for it.
+- [81 to 81 in belote: who scores?](https://belote.r3mberlabs.com/en/belote-tie.html): In a tied belote deal, the defenders score their points and the takers’ points wait for the next deal. Two worked examples, and the 91 each case.
+- [Belote score calculator](https://belote.r3mberlabs.com/en/belote-score-calculator.html): Enter the takers’ points, belote or a capot, and get both teams’ scores: contract made, contract failed or a tie.
+- [Belote with friends, at the table or far apart](https://belote.r3mberlabs.com/en/belote-with-friends.html): What you need for a game of belote with friends: 32 cards, two teams, five things to settle before the first deal, and how long it takes.
+- [Belote or coinche: what changes](https://belote.r3mberlabs.com/en/belote-vs-coinche.html): Same cards, same tricks, but another way to choose trumps. The differences between classic belote and coinche, in one table.
+- [Help and contact](https://belote.r3mberlabs.com/en/support.html)
