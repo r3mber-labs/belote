@@ -1,7 +1,7 @@
 <!doctype html><html lang="fr" data-type="software"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ENTAME Belote, jeu de belote classique sur iPhone</title>
-<meta name="description" content="ENTAME Belote, c’est la belote classique à quatre sur iPhone. En solo sans réseau, en ligne ou entre amis avec un code. Bientôt sur l’App Store, sans publicité.">
+<meta name="description" content="ENTAME Belote, c’est la belote classique à quatre sur iPhone. En solo sans réseau, en ligne ou entre amis avec un code. Sur l’App Store, sans publicité.">
 <link rel="canonical" href="https://belote.r3mberlabs.com/">
 <link rel="alternate" hreflang="fr" href="https://belote.r3mberlabs.com/"><link rel="alternate" hreflang="en" href="https://belote.r3mberlabs.com/en/"><link rel="alternate" hreflang="x-default" href="https://belote.r3mberlabs.com/">
 <meta name="theme-color" content="#100e10">
@@ -9,12 +9,12 @@
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="ENTAME Belote">
 <meta property="og:title" content="ENTAME Belote, la belote à quatre sur iPhone">
-<meta property="og:description" content="ENTAME Belote, c’est la belote classique à quatre sur iPhone. En solo sans réseau, en ligne ou entre amis avec un code. Bientôt sur l’App Store, sans publicité.">
+<meta property="og:description" content="ENTAME Belote, c’est la belote classique à quatre sur iPhone. En solo sans réseau, en ligne ou entre amis avec un code. Sur l’App Store, sans publicité.">
 <meta property="og:url" content="https://belote.r3mberlabs.com/">
 <meta property="og:image" content="https://belote.r3mberlabs.com/assets/img/partage-1200x630.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="ENTAME BELOTE en grandes lettres sur une table, entre quatre mains, avec le valet, le roi et la dame.">
+<meta property="og:image:alt" content="ENTAME BELOTE en grandes lettres sur une table, entre quatre mains, et une carte qui tombe.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/icon-32.png" sizes="32x32">
 <link rel="apple-touch-icon" href="assets/img/icon-180.png">
@@ -24,7 +24,7 @@
 <script defer src="jeu/accueil.js"></script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","@id":"https://belote.r3mberlabs.com/#app","name":"ENTAME Belote","url":"https://belote.r3mberlabs.com/","operatingSystem":"iOS","applicationCategory":"GameApplication","inLanguage":["fr","en"],"image":"https://belote.r3mberlabs.com/jeu/icone-200.png","author":{"@type":"Organization","name":"r3mber","url":"https://r3mberlabs.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"ENTAME Belote","url":"https://belote.r3mberlabs.com/","inLanguage":"fr"}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fr","mainEntity":[{"@type":"Question","name":"Je n’ai jamais joué. Je commence par où ?","acceptedAnswer":{"@type":"Answer","text":"Par les règles, une page avec les vraies cartes et un pli à décider. Ensuite, joue en solo. Les cartes interdites sont grisées, et si tu en touches une, le jeu te dit pourquoi."}},{"@type":"Question","name":"Quelles règles suit le jeu ?","acceptedAnswer":{"@type":"Answer","text":"La belote classique de la Fédération française de belote : une carte retournée, deux tours pour prendre, 162 points par donne. Pas d’annonces, ni sans-atout, ni tout-atout. Calculer le score d’une donne"}},{"@type":"Question","name":"Les cartes sont-elles distribuées au hasard ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Ton niveau et tes résultats n’entrent pas dans le mélange, et personne ne voit ta main."}},{"@type":"Question","name":"C’est pour quand ?","acceptedAnswer":{"@type":"Answer","text":"Bientôt sur l’App Store, pour iPhone et iPad, en français et en anglais. Nous n’avons pas encore de date à donner."}}]}</script></head>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","inLanguage":"fr","mainEntity":[{"@type":"Question","name":"Je n’ai jamais joué. Je commence par où ?","acceptedAnswer":{"@type":"Answer","text":"Par les règles, une page avec les vraies cartes et un pli à décider. Ensuite, joue en solo. Les cartes interdites sont grisées, et si tu en touches une, le jeu te dit pourquoi."}},{"@type":"Question","name":"Quelles règles suit le jeu ?","acceptedAnswer":{"@type":"Answer","text":"La belote classique de la Fédération française de belote : une carte retournée, deux tours pour prendre, 162 points par donne. Pas d’annonces, ni sans-atout, ni tout-atout. Calculer le score d’une donne"}},{"@type":"Question","name":"Les cartes sont-elles distribuées au hasard ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Ton niveau et tes résultats n’entrent pas dans le mélange, et personne ne voit ta main."}},{"@type":"Question","name":"Sur quels appareils ?","acceptedAnswer":{"@type":"Answer","text":"Sur iPhone et iPad, à partir d’iOS 17, en français et en anglais. ENTAME Belote sur l’App Store"}}]}</script></head>
 <body id="haut">
 <a href="#jeu" class="skip">Aller au contenu</a>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="fleche" viewBox="0 0 24 24"><path d="M2 12h19M12 3l9 9-9 9" fill="none" stroke="currentColor" stroke-width="2"/></symbol></svg>
@@ -38,9 +38,6 @@
   <div id="cadre">
     <div id="scene" aria-hidden="true">
       <img class="fond" src="jeu/table-1672.webp" srcset="jeu/table-800.webp 800w, jeu/table-1160.webp 1160w, jeu/table-1672.webp 1672w" sizes="100vw" width="1672" height="941" alt="" fetchpriority="high">
-      <img class="c" src="jeu/carte-roi.webp" alt="" style="left:37.022%;top:23.379%;width:13.098%">
-      <img class="c" src="jeu/carte-valet.webp" alt="" style="left:32.775%;top:40.914%;width:15.132%">
-      <img class="c" src="jeu/carte-dame.webp" alt="" style="left:51.495%;top:32.944%;width:12.5%">
       <svg class="o" style="left:1.136%;top:31.031%;width:12.590%" viewBox="0 0 128.2 256"><path fill-rule="evenodd" d="M0 0L126.1 0L126.1 47.6L60.9 47.6L60.9 90.1L124.2 90.1L124.2 143.2L60.9 143.2L60.9 202.6L128.2 202.6L128.2 256L0 256Z"/></svg>
       <svg class="o" style="left:14.875%;top:31.031%;width:15.742%" viewBox="0 0 160.3 256"><path fill-rule="evenodd" d="M0 0L61.1 0L106.7 126.6L106.7 0L160.3 0L160.3 256L102.4 256L53.3 122.3L53.3 256L0 256Z"/></svg>
       <svg class="o" style="left:31.462%;top:31.031%;width:14.318%" viewBox="0 0 145.8 256"><path fill-rule="evenodd" d="M0 0L145.8 0L145.8 51.8L100 51.8L100 256L39.4 256L39.4 51.8L0 51.8Z"/></svg>
@@ -62,17 +59,16 @@
   // La main du haut distribue le nom sur la table. Ici, avant la première image, pour ne pas montrer les lettres deux fois.
   (function(){
     var s=document.getElementById('scene'),calme=matchMedia('(prefers-reduced-motion: reduce)');
-    var l=[].slice.call(s.querySelectorAll('.l')),o=[].slice.call(s.querySelectorAll('.o')),c=[].slice.call(s.querySelectorAll('.c')),p=[].slice.call(s.querySelectorAll('.p')),f=s.querySelector('.fond');
-    var qui=[2,2,3],tours=[-96,74,-58,66,-84,40];
+    var l=[].slice.call(s.querySelectorAll('.l')),o=[].slice.call(s.querySelectorAll('.o')),p=[].slice.call(s.querySelectorAll('.p')),f=s.querySelector('.fond');
+    var tours=[-96,74,-58,66,-84,40];
     if(!s.animate)return;
     function secousse(t,q){
       s.animate([{transform:'none'},{transform:'translate('+(-.05*q)+'%,'+.3*q+'%) scale('+(1+.002*q)+')',offset:.22},{transform:'translate('+.03*q+'%,'+(-.1*q)+'%)',offset:.55},{transform:'none'}],{delay:t,duration:260,easing:'ease-out',composite:'add'});
-      c.forEach(function(e,i){e.animate([{transform:'none'},{transform:'translateY('+(-1.6*q)+'%) rotate('+(i%2?-.5:.5)*q+'deg)',offset:.3},{transform:'none'}],{delay:t,duration:240,easing:'ease-out',composite:'add'})});
     }
-    // Une carte jetée : elle quitte la main petite et de travers, passe au plus près de l'œil, puis tombe à plat.
+    // Une lettre jetée comme une carte : elle quitte la main petite et de travers, passe au plus près de l'œil, puis tombe à plat.
     function jeter(e,ombre,t,tour,haut,duree){
       var b=s.getBoundingClientRect(),r={x:e.offsetLeft||parseFloat(e.style.left)/100*b.width,y:parseFloat(e.style.top)/100*b.height,w:parseFloat(e.style.width)/100*b.width};
-      var h=e.tagName==='IMG'?r.w*1.2:.4474*b.height,dx=.6*b.width-(r.x+r.w/2),dy=.235*b.height-(r.y+h/2);
+      var h=.4474*b.height,dx=.6*b.width-(r.x+r.w/2),dy=.235*b.height-(r.y+h/2);
       var v=function(a,z,g,i){return 'translate3d('+dx*a+'px,'+(dy*a-(z-1)*b.height*.1)+'px,0) rotateX('+i+'deg) rotate('+g+'deg) scale('+z+')'};
       var k=[{transform:v(1,.13,tour,0),opacity:0,easing:'cubic-bezier(.3,.5,.5,1)'},{transform:v(.86,.3,tour*.8,24),opacity:1,offset:.13,easing:'cubic-bezier(.16,.7,.35,1)'},{transform:v(.04,haut,tour*.06,14),opacity:1,offset:.72,easing:'cubic-bezier(.55,0,.95,.45)'},{transform:v(0,1,0,0),opacity:1}];
       e.animate(k,{delay:t,duration:duree,fill:'backwards'});
@@ -80,14 +76,14 @@
       return t+duree;
     }
     var enCours=0;
-    var arreter=function(){[].concat(l,o,c,p,s).forEach(function(e){e.getAnimations().forEach(function(a){if(!(window.CSSTransition&&a instanceof CSSTransition))a.cancel()})})};
+    var arreter=function(){[].concat(l,o,p,s).forEach(function(e){e.getAnimations().forEach(function(a){if(!(window.CSSTransition&&a instanceof CSSTransition))a.cancel()})})};
     // Avant de redonner, les lettres repartent dans la main. Renvoie la durée du geste.
     window.ramasser=function(){
       if(calme.matches)return 0;
       arreter(); enCours=performance.now()+520;
       var b=s.getBoundingClientRect();
-      [].concat(l,o,c).forEach(function(e,i){
-        var g=e.getBoundingClientRect(),dx=b.left+.6*b.width-(g.left+g.width/2),dy=b.top+.235*b.height-(g.top+g.height/2),k=e.tagName==='IMG'?2:i%6;
+      [].concat(l,o).forEach(function(e,i){
+        var g=e.getBoundingClientRect(),dx=b.left+.6*b.width-(g.left+g.width/2),dy=b.top+.235*b.height-(g.top+g.height/2),k=i%6;
         e.animate([{transform:'none',easing:'cubic-bezier(.5,0,.8,.4)'},{transform:'translate('+dx+'px,'+dy+'px) rotate('+tours[k]*.7+'deg) scale(.13)',opacity:e.classList.contains('o')?0:1,offset:.94},{transform:'translate('+dx+'px,'+dy+'px) scale(.1)',opacity:0}],{delay:(5-k)*26,duration:350,fill:'both'});
       });
       p.forEach(function(e){e.animate([{opacity:0},{opacity:0}],{duration:1,fill:'forwards'})});
@@ -99,7 +95,6 @@
       var t=quand||0,fins=[];
       l.forEach(function(e,i){
         var der=i===5,duree=der?760:600,d=t+i*118+(der?90:0);
-        c.forEach(function(x,j){if(qui[j]===i)jeter(x,null,d-30,-tours[i],1.1,duree-20)});
         var fin=jeter(e,o[i],d,tours[i],der?1.24:1.17,duree); fins.push(fin); secousse(fin-8,der?3.2:1);
         // Les pouces reviennent sur la lettre une fois qu'elle est posée.
         if(i===1||i===4)p[i>>2].animate([{opacity:0},{opacity:0,offset:.93},{opacity:1}],{duration:fin,fill:'backwards'});
@@ -148,7 +143,7 @@
       <dt>En ligne</dt><dd>Une donne, 501 ou 1000 points, comme tu veux.</dd>
       <dt>Entre amis</dt><dd>Un code à six chiffres, et vous êtes à la même table.</dd>
     </dl>
-    <p class="bientot">Bientôt sur l’App Store.</p>
+    <a class="bouton magasin" href="https://apps.apple.com/fr/app/id6853236145" rel="noopener noreferrer">Télécharger dans l’App Store</a>
     <p class="petit">Aucune publicité. C’est un engagement.</p>
   </div>
   <div class="telephone"><img src="jeu/ecran-table.webp" width="780" height="1688" alt="Le jeu sur iPhone, atout carreau : tu poses le roi, « Belote » s’affiche au-dessus de toi, et la dame est encore dans ta main."></div>
@@ -213,7 +208,7 @@
     <details open><summary>Je n’ai jamais joué. Je commence par où ?</summary><p>Par <a href="regles-de-la-belote.html">les règles</a>, une page avec les vraies cartes et un pli à décider. Ensuite, joue en solo. Les cartes interdites sont grisées, et si tu en touches une, le jeu te dit pourquoi.</p></details>
     <details><summary>Quelles règles suit le jeu ?</summary><p>La belote classique de la Fédération française de belote : une carte retournée, deux tours pour prendre, 162 points par donne. Pas d’annonces, ni sans-atout, ni tout-atout. <a href="calculateur-score-belote.html">Calculer le score d’une donne</a></p></details>
     <details><summary>Les cartes sont-elles distribuées au hasard ?</summary><p>Oui. Ton niveau et tes résultats n’entrent pas dans le mélange, et personne ne voit ta main.</p></details>
-    <details><summary>C’est pour quand ?</summary><p>Bientôt sur l’App Store, pour iPhone et iPad, en français et en anglais. Nous n’avons pas encore de date à donner.</p></details>
+    <details><summary>Sur quels appareils ?</summary><p>Sur iPhone et iPad, à partir d’iOS 17, en français et en anglais. <a href="https://apps.apple.com/fr/app/id6853236145" rel="noopener noreferrer">ENTAME Belote sur l’App Store</a></p></details>
   </div>
 </section>
 
@@ -237,10 +232,11 @@
 
 <section id="telecharger">
   <img loading="lazy" width="100" height="100" alt="" src="jeu/icone-200.png">
-  <div><h2>ENTAME Belote</h2><p>Bientôt sur l’App Store, pour iPhone et iPad.</p></div>
+  <div><h2>ENTAME Belote</h2><p>Pour iPhone et iPad.</p></div>
+  <a class="bouton magasin" href="https://apps.apple.com/fr/app/id6853236145" rel="noopener noreferrer">Télécharger dans l’App Store</a>
 </section>
 </main>
-<footer><a class="studio" href="https://r3mberlabs.com/"><img src="jeu/studio.svg" loading="lazy" width="124" height="39" alt="r3mber, le studio"></a><nav aria-label="Informations"><a href="guides.html">Guides</a><a href="support.html">Aide</a><a href="conditions.html">Conditions d’utilisation</a><a href="confidentialite.html">Confidentialité</a><a href="mentions-legales.html">Mentions légales</a></nav><p>ENTAME Belote, un jeu du studio r3mber. Bientôt sur l’App Store.<br>Une question&#8239;? <a href="mailto:support@r3mberlabs.com">support@r3mberlabs.com</a></p></footer>
+<footer><a class="studio" href="https://r3mberlabs.com/"><img src="jeu/studio.svg" loading="lazy" width="124" height="39" alt="r3mber, le studio"></a><nav aria-label="Informations"><a href="guides.html">Guides</a><a href="support.html">Aide</a><a href="conditions.html">Conditions d’utilisation</a><a href="confidentialite.html">Confidentialité</a><a href="mentions-legales.html">Mentions légales</a></nav><p>ENTAME Belote, un jeu du studio r3mber. <a href="https://apps.apple.com/fr/app/id6853236145" rel="noopener noreferrer">Sur l’App Store</a><br>Une question&#8239;? <a href="mailto:support@r3mberlabs.com">support@r3mberlabs.com</a></p></footer>
 <dialog aria-label="Cinq écrans du jeu" id="zoom">
   <form method="dialog"><button autofocus>Fermer</button></form>
   <div><button class="rond avant" aria-label="Écran précédent"><svg aria-hidden="true"><use href="#fleche"/></svg></button>

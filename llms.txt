@@ -2,7 +2,7 @@
 
 > ENTAME Belote est un jeu de belote classique pour iPhone, créé par le studio r3mber. On y joue à quatre, deux contre deux, en solo hors connexion, en ligne ou entre amis à une table privée.
 
-- État : pas encore sorti. Bientôt sur l’App Store, en français et en anglais, sans date annoncée.
+- Sur l’App Store, pour iPhone et iPad, en français et en anglais.
 - Modes : Solo hors connexion et En ligne (une donne, 501 ou 1000 points), Entre amis (table rejointe avec un code à six chiffres, 501 ou 1000 points).
 - Règles : belote classique de la Fédération française de belote. Une carte retournée, deux tours pour prendre, 162 points par donne. Ni annonces, ni sans-atout, ni tout-atout. La coinche n’est pas dans le jeu.
 - Aucune publicité.

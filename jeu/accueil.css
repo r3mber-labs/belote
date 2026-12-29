@@ -47,7 +47,7 @@ header nav a:hover{text-decoration:underline}
 #scene .l path{pointer-events:auto;cursor:grab}
 #scene .o{fill:#000;opacity:.55;filter:blur(.45vw);translate:.25% .9%}
 #scene .p{pointer-events:none}
-#scene.attente .l,#scene.attente .o,#scene.attente .c{opacity:0}
+#scene.attente .l,#scene.attente .o{opacity:0}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){#scene .l:hover{scale:1.022;translate:0 -1.4%}}
 #son{position:absolute;right:var(--marge);bottom:clamp(8px,1.6vw,24px);display:flex;align-items:center;gap:.5em;font-size:clamp(14px,1.05vw,17px);font-weight:700;text-shadow:0 0 12px #000}
 #son[aria-pressed=true]{color:var(--azur)}
@@ -60,7 +60,7 @@ header nav a:hover{text-decoration:underline}
 #jeu h2+p{font-size:1.15em}
 .modes{margin:1.6em 0 1.8em;display:grid;grid-template-columns:auto 1fr;gap:.55em 1.6em;max-width:46ch}
 .modes dt{font-weight:800}
-.bientot{font-weight:700}
+.magasin{display:inline-flex;align-items:center;text-decoration:none}
 .telephone{justify-self:center;width:min(100%,42svh,430px)}
 .telephone img{width:100%;border-radius:clamp(26px,3vw,46px);box-shadow:0 0 0 1px #fff4e233}
 
@@ -187,6 +187,7 @@ details p{padding:0 0 1.4em;max-width:54ch}
 #telecharger>img{border-radius:22%;width:clamp(64px,6.6vw,110px)}
 #telecharger h2{font-size:clamp(28px,3.2vw,58px)}
 #telecharger>div{flex:1}
+#telecharger .magasin{background:var(--noir);color:var(--ivoire)}
 
 footer{padding:clamp(36px,4vw,70px) var(--marge) max(2.6em,env(safe-area-inset-bottom));display:grid;grid-template-columns:1fr auto;gap:1.6em 2em;font-size:15px}
 footer .studio{min-height:44px;display:inline-flex;align-items:center;justify-self:start}
